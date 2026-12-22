@@ -1,0 +1,6 @@
+services:
+  - type: web
+    name: shiva-dev-portfolio
+    runtime: static
+    buildCommand: echo "Static HTML site — no build step required"
+    staticPublishPath: .
